@@ -379,6 +379,39 @@ h3 {
   z-index: 0;
 }
 
+/* =========================
+   DOTTED LINES PROJECT 3
+   ========================= */
+
+#project3::after {
+  top: 285px;
+  right: 33%;
+  z-index: 0;
+}
+
+#project3::before {
+  bottom: 400px;
+  left: 45%;
+  z-index: 0;
+}
+
+
+/* =========================
+   DOTTED LINES PROJECT 4
+   ========================= */
+
+#project4::after {
+  top: 380px;
+  right: 34%;
+  z-index: 0;
+}
+
+#project4::before {
+  bottom: 350px;
+  left: 45%;
+  z-index: 0;
+}
+
 
 /* FIX SPACING PROJECT BLOCKS */
 
@@ -409,8 +442,12 @@ h3 {
   z-index: 2;
 }
 
+/* PROCESS TEXT ALIGNMENT */
+
 #processWMD p,
-#processHavik p {
+#processHavik p,
+#process3 p,
+#process4 p {
   width: 65%;
   text-align: center;
   margin: 30px auto;
@@ -468,8 +505,14 @@ h3 {
   margin-bottom: 0px;
 }
 
+/* =========================
+   OVERLAP + PROCESS SPACING
+   ========================= */
+
 #processWMD,
-#processHavik {
+#processHavik,
+#process3,
+#process4 {
   margin-top: -170px;
   padding-top: 60px;
   position: relative;
@@ -477,7 +520,9 @@ h3 {
 }
 
 #processWMD h2,
-#processHavik h2 {
+#processHavik h2,
+#process3 h2,
+#process4 h2 {
   margin-top: 40px;
 }
 
@@ -728,23 +773,29 @@ h3 {
   }
 
   #processWMD p,
-  #processHavik p,
-  #about p {
-    margin-bottom: 0;
-  }
+#processHavik p,
+#process3 p,
+#process4 p,
+#about p {
+  margin-bottom: 0;
+}
 
   #processWMD .btn,
-  #processHavik .btn,
-  #about .btn {
-    margin-top: 5px;
-  }
+#processHavik .btn,
+#process3 .btn,
+#process4 .btn,
+#about .btn {
+  margin-top: 5px;
+}
 
-  #processWMD p,
-  #processHavik p {
-    width: 65%;
-    text-align: center;
-    margin: 30px auto;
-  }
+ #processWMD p,
+#processHavik p,
+#process3 p,
+#process4 p {
+  width: 65%;
+  text-align: center;
+  margin: 30px auto;
+}
 
   .hero {
     padding-top: 0px;
@@ -824,21 +875,25 @@ h3 {
   }
 
   #processWMD,
-  #processHavik {
-    margin-top: 0;
-    padding-top: 1px;
-    position: relative;
-    z-index: 1;
-  }
+#processHavik,
+#process3,
+#process4 {
+  margin-top: 0;
+  padding-top: 1px;
+  position: relative;
+  z-index: 1;
+}
 
   #processWMD p,
-  #processHavik p {
-    width: 95%;
-    max-width: 95%;
-    margin-top: 40px;
-    margin-bottom: 30px;
-    display: block;
-  }
+#processHavik p,
+#process3 p,
+#process4 p {
+  width: 95%;
+  max-width: 95%;
+  margin-top: 40px;
+  margin-bottom: 30px;
+  display: block;
+}
 
   #about p {
     width: 95%;
